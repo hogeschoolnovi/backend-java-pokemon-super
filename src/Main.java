@@ -1,12 +1,12 @@
 public class Main {
     public static void main(String[] args) {
 
-        FirePokemon charmander = new FirePokemon("Charmander", 12, 39, "spicy berries", "Char char!", 800, "Blaze");
+        GrassPokemon bulbasaur = new GrassPokemon("Bulbasaur", 9, 45, "sunlight", "Bulba bulba!", 50, "bulb");
 
-        charmander.eats();       // geërfd van Pokemon
-        charmander.speaks();     // overridden in FirePokemon
-        charmander.inferno();
-        charmander.fireLash();
-        System.out.println(charmander.getName() + " is of type " + charmander.getType());
+        bulbasaur.eats();
+        bulbasaur.speaks();
+        bulbasaur.leafStorm();
+        bulbasaur.solarBeam();
+        System.out.println(bulbasaur.getName() + " is of type " + bulbasaur.getType());
     }
 }
