@@ -1,13 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        Pokemon pikachu = new Pokemon("Pikachu", 10, 35, "berries", "Pika pika!", "electric");
 
-        pikachu.eats();
-        pikachu.speaks();
+        FirePokemon charmander = new FirePokemon("Charmander", 12, 39, "spicy berries", "Char char!", 800, "Blaze");
 
-        System.out.println(pikachu.getName() + " has " + pikachu.getHp() + " hp");
-
-        pikachu.setHp(20);
-        System.out.println(pikachu.getName() + " now has " + pikachu.getHp() + " hp");
+        charmander.eats();       // geërfd van Pokemon
+        charmander.speaks();     // overridden in FirePokemon
+        charmander.inferno();
+        charmander.fireLash();
+        System.out.println(charmander.getName() + " is of type " + charmander.getType());
     }
 }

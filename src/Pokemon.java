@@ -6,7 +6,7 @@ public class Pokemon {
     private String sound;
     private String type;
 
-    public Pokemon(String name, int level, int hp, String food, String sound, String Type) {
+    public Pokemon(String name, int level, int hp, String food, String sound, String type) {
         this.name = name;
         this.level = level;
         this.hp = hp;
